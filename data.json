@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T14:43:50+00:00",
+  "updated_at": "2026-12-01T22:05:01+00:00",
   "plays": [
     {
       "url": "https://tiyatrolar.com.tr/tiyatro/odenmeyecek-odemiyoruz-2",
@@ -34,15 +34,6 @@
       "image": "https://tiyatrolar.com.tr/files/activity/m/monologlar-muzesi-pavyon/image/monologlar-muzesi-pavyon.jpg",
       "ticket_url": "https://tiyatrolar.com.tr/tiyatro-bilet/monologlar-muzesi-pavyon",
       "sessions": [
-        {
-          "date": "2026-11-30",
-          "weekday_tr": "Pazartesi",
-          "time": "20:30",
-          "venue": "",
-          "city": "",
-          "venue_url": "",
-          "first_seen": "2026-10-05T10:59:37+00:00"
-        },
         {
           "date": "2026-12-10",
           "weekday_tr": "Perşembe",
@@ -239,6 +230,15 @@
           "city": "İstanbul",
           "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/acibadem-universitesi-acu-sahne",
           "first_seen": "2026-09-23T13:40:59+00:00"
+        },
+        {
+          "date": "2027-01-16",
+          "weekday_tr": "Cumartesi",
+          "time": "20:30",
+          "venue": "Sahne Pulchérie",
+          "city": "İstanbul",
+          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/sahne-pulchrie",
+          "first_seen": "2026-12-01T22:05:01+00:00"
         }
       ],
       "error": null
@@ -627,15 +627,6 @@
       "ticket_url": "https://tiyatrolar.com.tr/tiyatro-bilet/bir-ceyiz-sozlesmesi",
       "sessions": [
         {
-          "date": "2026-12-01",
-          "weekday_tr": "Salı",
-          "time": "20:30",
-          "venue": "",
-          "city": "",
-          "venue_url": "",
-          "first_seen": "2026-10-30T10:36:13+00:00"
-        },
-        {
           "date": "2026-12-02",
           "weekday_tr": "Çarşamba",
           "time": "18:00",
@@ -831,7 +822,35 @@
       "title": "Bence Katil Öldürdü",
       "image": "https://tiyatrolar.com.tr/files/activity/b/bence-katil-oldurdu/image/bence-katil-oldurdu.jpg",
       "ticket_url": "https://tiyatrolar.com.tr/tiyatro/bence-katil-oldurdu",
-      "sessions": [],
+      "sessions": [
+        {
+          "date": "2026-12-25",
+          "weekday_tr": "Cuma",
+          "time": "20:00",
+          "venue": "Atatürk Kültür Merkezi",
+          "city": "İstanbul",
+          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/ataturk-kultur-merkezi",
+          "first_seen": "2026-12-01T22:05:01+00:00"
+        },
+        {
+          "date": "2026-12-26",
+          "weekday_tr": "Cumartesi",
+          "time": "15:00",
+          "venue": "Atatürk Kültür Merkezi",
+          "city": "İstanbul",
+          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/ataturk-kultur-merkezi",
+          "first_seen": "2026-12-01T22:05:01+00:00"
+        },
+        {
+          "date": "2026-12-26",
+          "weekday_tr": "Cumartesi",
+          "time": "20:00",
+          "venue": "Atatürk Kültür Merkezi",
+          "city": "İstanbul",
+          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/ataturk-kultur-merkezi",
+          "first_seen": "2026-12-01T22:05:01+00:00"
+        }
+      ],
       "error": null
     },
     {
@@ -839,7 +858,26 @@
       "title": "Aslında Kaşık Yok",
       "image": "https://tiyatrolar.com.tr/files/activity/a/aslinda-kasik-yok/image/aslinda-kasik-yok.jpg",
       "ticket_url": "https://tiyatrolar.com.tr/tiyatro/aslinda-kasik-yok",
-      "sessions": [],
+      "sessions": [
+        {
+          "date": "2026-12-29",
+          "weekday_tr": "Salı",
+          "time": "20:00",
+          "venue": "Mecidiyeköy Büyük Sahne",
+          "city": "İstanbul",
+          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/mecidiyekoy-buyuk-sahne",
+          "first_seen": "2026-12-01T22:05:01+00:00"
+        },
+        {
+          "date": "2026-12-30",
+          "weekday_tr": "Çarşamba",
+          "time": "20:00",
+          "venue": "Mecidiyeköy Büyük Sahne",
+          "city": "İstanbul",
+          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/mecidiyekoy-buyuk-sahne",
+          "first_seen": "2026-12-01T22:05:01+00:00"
+        }
+      ],
       "error": null
     },
     {
