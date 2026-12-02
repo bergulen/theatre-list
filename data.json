@@ -1,33 +1,6 @@
 {
-  "updated_at": "2026-12-01T22:05:01+00:00",
+  "updated_at": "2026-12-02T18:27:53+00:00",
   "plays": [
-    {
-      "url": "https://tiyatrolar.com.tr/tiyatro/odenmeyecek-odemiyoruz-2",
-      "title": "Ödenmeyecek! Ödemiyoruz!",
-      "image": "https://tiyatrolar.com.tr/files/activity/o/odenmeyecek-odemiyoruz-2/image/odenmeyecek-odemiyoruz-2.jpg",
-      "ticket_url": "https://tiyatrolar.com.tr/tiyatro-bilet/odenmeyecek-odemiyoruz-2",
-      "sessions": [
-        {
-          "date": "2026-12-15",
-          "weekday_tr": "Salı",
-          "time": "20:30",
-          "venue": "Oyun Atölyesi",
-          "city": "İstanbul",
-          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/oyun-atolyesi",
-          "first_seen": "2026-11-03T11:29:17+00:00"
-        },
-        {
-          "date": "2026-12-20",
-          "weekday_tr": "Pazar",
-          "time": "20:30",
-          "venue": "Muammer Karaca Tiyatrosu",
-          "city": "İstanbul",
-          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/muammer-karaca-tiyatrosu",
-          "first_seen": "2026-11-17T12:38:41+00:00"
-        }
-      ],
-      "error": null
-    },
     {
       "url": "https://tiyatrolar.com.tr/tiyatro/monologlar-muzesi-pavyon",
       "title": "Monologlar Müzesi Pavyon",
@@ -176,6 +149,15 @@
           "city": "İstanbul",
           "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/caddebostan-kultur-merkezi",
           "first_seen": "2026-11-20T12:21:12+00:00"
+        },
+        {
+          "date": "2027-01-16",
+          "weekday_tr": "Cumartesi",
+          "time": "20:30",
+          "venue": "Koma Sahnesi",
+          "city": "İstanbul",
+          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/koma-sahnesi",
+          "first_seen": "2026-12-02T18:27:53+00:00"
         }
       ],
       "error": null
@@ -300,16 +282,16 @@
       "url": "https://tiyatrolar.com.tr/tiyatro/leke",
       "title": "Leke",
       "image": "https://tiyatrolar.com.tr/files/activity/l/leke/image/leke.jpg",
-      "ticket_url": "https://tiyatrolar.com.tr/tiyatro-bilet/leke",
+      "ticket_url": "https://tiyatrolar.com.tr/tiyatro/leke",
       "sessions": [
         {
           "date": "2026-12-08",
           "weekday_tr": "Salı",
           "time": "20:30",
-          "venue": "Kadıköy Barış Manço Kültür Merkezi",
-          "city": "İstanbul",
-          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/kadikoy-baris-manco-kultur-merkezi",
-          "first_seen": "2026-11-11T11:35:50+00:00"
+          "venue": "",
+          "city": "",
+          "venue_url": "",
+          "first_seen": "2026-12-02T18:27:53+00:00"
         }
       ],
       "error": null
@@ -621,195 +603,6 @@
       "error": "Last check failed: 403 Client Error: Forbidden for url: https://www.bubilet.com.tr/istanbul/etkinlik/devlerin-savasi-"
     },
     {
-      "url": "https://tiyatrolar.com.tr/tiyatro/bir-ceyiz-sozlesmesi",
-      "title": "Bir Çeyiz Sözleşmesi",
-      "image": "https://tiyatrolar.com.tr/files/activity/b/bir-ceyiz-sozlesmesi/image/bir-ceyiz-sozlesmesi.jpg",
-      "ticket_url": "https://tiyatrolar.com.tr/tiyatro-bilet/bir-ceyiz-sozlesmesi",
-      "sessions": [
-        {
-          "date": "2026-12-02",
-          "weekday_tr": "Çarşamba",
-          "time": "18:00",
-          "venue": "",
-          "city": "",
-          "venue_url": "",
-          "first_seen": "2026-11-29T12:47:51+00:00"
-        },
-        {
-          "date": "2026-12-02",
-          "weekday_tr": "Çarşamba",
-          "time": "20:30",
-          "venue": "",
-          "city": "",
-          "venue_url": "",
-          "first_seen": "2026-11-03T11:29:17+00:00"
-        },
-        {
-          "date": "2026-12-03",
-          "weekday_tr": "Perşembe",
-          "time": "18:00",
-          "venue": "",
-          "city": "",
-          "venue_url": "",
-          "first_seen": "2026-11-05T11:43:33+00:00"
-        },
-        {
-          "date": "2026-12-03",
-          "weekday_tr": "Perşembe",
-          "time": "21:00",
-          "venue": "",
-          "city": "",
-          "venue_url": "",
-          "first_seen": "2026-11-05T11:43:33+00:00"
-        },
-        {
-          "date": "2026-12-04",
-          "weekday_tr": "Cuma",
-          "time": "18:00",
-          "venue": "",
-          "city": "",
-          "venue_url": "",
-          "first_seen": "2026-11-20T12:21:12+00:00"
-        },
-        {
-          "date": "2026-12-04",
-          "weekday_tr": "Cuma",
-          "time": "21:00",
-          "venue": "",
-          "city": "",
-          "venue_url": "",
-          "first_seen": "2026-10-27T09:27:31+00:00"
-        },
-        {
-          "date": "2027-01-12",
-          "weekday_tr": "Salı",
-          "time": "18:00",
-          "venue": "Yeniköy Panayia Kilisesi",
-          "city": "İstanbul",
-          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/yenikoy-panayia-kilisesi",
-          "first_seen": "2026-11-09T12:20:55+00:00"
-        },
-        {
-          "date": "2027-01-12",
-          "weekday_tr": "Salı",
-          "time": "20:30",
-          "venue": "Yeniköy Panayia Kilisesi",
-          "city": "İstanbul",
-          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/yenikoy-panayia-kilisesi",
-          "first_seen": "2026-11-09T12:20:55+00:00"
-        },
-        {
-          "date": "2027-01-13",
-          "weekday_tr": "Çarşamba",
-          "time": "18:00",
-          "venue": "Yeniköy Panayia Kilisesi",
-          "city": "İstanbul",
-          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/yenikoy-panayia-kilisesi",
-          "first_seen": "2026-11-09T12:20:55+00:00"
-        },
-        {
-          "date": "2027-01-13",
-          "weekday_tr": "Çarşamba",
-          "time": "20:30",
-          "venue": "Yeniköy Panayia Kilisesi",
-          "city": "İstanbul",
-          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/yenikoy-panayia-kilisesi",
-          "first_seen": "2026-11-09T12:20:55+00:00"
-        },
-        {
-          "date": "2027-01-15",
-          "weekday_tr": "Cuma",
-          "time": "18:00",
-          "venue": "Yeniköy Panayia Kilisesi",
-          "city": "İstanbul",
-          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/yenikoy-panayia-kilisesi",
-          "first_seen": "2026-11-09T12:20:55+00:00"
-        },
-        {
-          "date": "2027-01-15",
-          "weekday_tr": "Cuma",
-          "time": "20:30",
-          "venue": "Yeniköy Panayia Kilisesi",
-          "city": "İstanbul",
-          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/yenikoy-panayia-kilisesi",
-          "first_seen": "2026-11-09T12:20:55+00:00"
-        },
-        {
-          "date": "2027-02-02",
-          "weekday_tr": "Salı",
-          "time": "18:00",
-          "venue": "Yeniköy Panayia Kilisesi",
-          "city": "İstanbul",
-          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/yenikoy-panayia-kilisesi",
-          "first_seen": "2026-11-09T12:20:55+00:00"
-        },
-        {
-          "date": "2027-02-02",
-          "weekday_tr": "Salı",
-          "time": "20:30",
-          "venue": "Yeniköy Panayia Kilisesi",
-          "city": "İstanbul",
-          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/yenikoy-panayia-kilisesi",
-          "first_seen": "2026-11-09T12:20:55+00:00"
-        },
-        {
-          "date": "2027-02-03",
-          "weekday_tr": "Çarşamba",
-          "time": "18:00",
-          "venue": "Yeniköy Panayia Kilisesi",
-          "city": "İstanbul",
-          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/yenikoy-panayia-kilisesi",
-          "first_seen": "2026-11-09T12:20:55+00:00"
-        },
-        {
-          "date": "2027-02-03",
-          "weekday_tr": "Çarşamba",
-          "time": "20:30",
-          "venue": "Yeniköy Panayia Kilisesi",
-          "city": "İstanbul",
-          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/yenikoy-panayia-kilisesi",
-          "first_seen": "2026-11-09T12:20:55+00:00"
-        },
-        {
-          "date": "2027-02-04",
-          "weekday_tr": "Perşembe",
-          "time": "18:00",
-          "venue": "Yeniköy Panayia Kilisesi",
-          "city": "İstanbul",
-          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/yenikoy-panayia-kilisesi",
-          "first_seen": "2026-11-09T12:20:55+00:00"
-        },
-        {
-          "date": "2027-02-04",
-          "weekday_tr": "Perşembe",
-          "time": "20:30",
-          "venue": "Yeniköy Panayia Kilisesi",
-          "city": "İstanbul",
-          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/yenikoy-panayia-kilisesi",
-          "first_seen": "2026-11-09T12:20:55+00:00"
-        },
-        {
-          "date": "2027-02-05",
-          "weekday_tr": "Cuma",
-          "time": "18:00",
-          "venue": "Yeniköy Panayia Kilisesi",
-          "city": "İstanbul",
-          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/yenikoy-panayia-kilisesi",
-          "first_seen": "2026-11-09T12:20:55+00:00"
-        },
-        {
-          "date": "2027-02-05",
-          "weekday_tr": "Cuma",
-          "time": "20:30",
-          "venue": "Yeniköy Panayia Kilisesi",
-          "city": "İstanbul",
-          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/yenikoy-panayia-kilisesi",
-          "first_seen": "2026-11-09T12:20:55+00:00"
-        }
-      ],
-      "error": null
-    },
-    {
       "url": "https://tiyatrolar.com.tr/tiyatro/babamin-kelimeleriyle",
       "title": "Babamın Kelimeleriyle",
       "image": "https://tiyatrolar.com.tr/files/activity/b/babamin-kelimeleriyle/image/babamin-kelimeleriyle.jpg",
@@ -958,15 +751,6 @@
       "ticket_url": "https://tiyatrolar.com.tr/tiyatro/yoldan-cikan-oyun-3",
       "sessions": [
         {
-          "date": "2026-12-02",
-          "weekday_tr": "Çarşamba",
-          "time": "20:00",
-          "venue": "Kağıthane Sadabad Sahnesi",
-          "city": "İstanbul",
-          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/kagithane-sadabad-sahnesi",
-          "first_seen": "2026-11-19T12:20:01+00:00"
-        },
-        {
           "date": "2026-12-03",
           "weekday_tr": "Perşembe",
           "time": "20:00",
@@ -1073,6 +857,42 @@
           "city": "İstanbul",
           "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/oyun-atolyesi",
           "first_seen": "2026-11-17T12:38:41+00:00"
+        },
+        {
+          "date": "2027-01-04",
+          "weekday_tr": "Pazartesi",
+          "time": "20:30",
+          "venue": "Oyun Atölyesi",
+          "city": "İstanbul",
+          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/oyun-atolyesi",
+          "first_seen": "2026-12-02T18:27:53+00:00"
+        },
+        {
+          "date": "2027-01-05",
+          "weekday_tr": "Salı",
+          "time": "20:30",
+          "venue": "Oyun Atölyesi",
+          "city": "İstanbul",
+          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/oyun-atolyesi",
+          "first_seen": "2026-12-02T18:27:53+00:00"
+        }
+      ],
+      "error": null
+    },
+    {
+      "url": "https://tiyatrolar.com.tr/tiyatro/saksakcilar",
+      "title": "Şakşakçılar",
+      "image": "https://tiyatrolar.com.tr/files/activity/s/saksakcilar/image/saksakcilar.jpg",
+      "ticket_url": "https://tiyatrolar.com.tr/tiyatro/saksakcilar",
+      "sessions": [
+        {
+          "date": "2027-01-13",
+          "weekday_tr": "Çarşamba",
+          "time": "20:30",
+          "venue": "Oyun Atölyesi",
+          "city": "İstanbul",
+          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/oyun-atolyesi",
+          "first_seen": "2026-12-02T18:27:53+00:00"
         }
       ],
       "error": null
