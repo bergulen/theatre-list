@@ -1,7 +1,6 @@
 # Plays to follow: paste one tiyatrolar.com.tr play link per line.
 # Lines starting with # are ignored, so you can leave notes.
 
-https://tiyatrolar.com.tr/tiyatro/odenmeyecek-odemiyoruz-2
 https://tiyatrolar.com.tr/tiyatro/monologlar-muzesi-pavyon
 https://tiyatrolar.com.tr/tiyatro/tebdil
 https://tiyatrolar.com.tr/tiyatro/tut-elimden-rovni
@@ -20,7 +19,6 @@ https://www.bubilet.com.tr/istanbul/etkinlik/baba
 https://www.bubilet.com.tr/istanbul/etkinlik/sesler-salih-bademci
 https://www.bubilet.com.tr/istanbul/etkinlik/balli-sut
 https://www.bubilet.com.tr/istanbul/etkinlik/devlerin-savasi-
-https://tiyatrolar.com.tr/tiyatro/bir-ceyiz-sozlesmesi
 https://tiyatrolar.com.tr/tiyatro/babamin-kelimeleriyle
 https://tiyatrolar.com.tr/tiyatro/bence-katil-oldurdu
 https://tiyatrolar.com.tr/tiyatro/aslinda-kasik-yok
@@ -29,4 +27,5 @@ https://tiyatrolar.com.tr/tiyatro/oylece-durur-zaman
 https://tiyatrolar.com.tr/tiyatro/yoldan-cikan-oyun-3
 https://tiyatrolar.com.tr/tiyatro/harika-seyler-listesi
 https://tiyatrolar.com.tr/tiyatro/kel-diva
+https://tiyatrolar.com.tr/tiyatro/saksakcilar
 
