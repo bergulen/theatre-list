@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T12:48:01+00:00",
+  "updated_at": "2026-12-06T12:45:53+00:00",
   "plays": [
     {
       "url": "https://tiyatrolar.com.tr/tiyatro/monologlar-muzesi-pavyon",
@@ -748,17 +748,7 @@
       "title": "Yoldan Çıkan Oyun",
       "image": "https://tiyatrolar.com.tr/files/activity/y/yoldan-cikan-oyun-3/image/yoldan-cikan-oyun-3.jpg",
       "ticket_url": "https://tiyatrolar.com.tr/tiyatro/yoldan-cikan-oyun-3",
-      "sessions": [
-        {
-          "date": "2026-12-05",
-          "weekday_tr": "Cumartesi",
-          "time": "20:00",
-          "venue": "Kağıthane Sadabad Sahnesi",
-          "city": "İstanbul",
-          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/kagithane-sadabad-sahnesi",
-          "first_seen": "2026-11-19T12:20:01+00:00"
-        }
-      ],
+      "sessions": [],
       "error": null
     },
     {
