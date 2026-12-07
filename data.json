@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T12:45:53+00:00",
+  "updated_at": "2026-12-07T14:27:41+00:00",
   "plays": [
     {
       "url": "https://tiyatrolar.com.tr/tiyatro/monologlar-muzesi-pavyon",
@@ -178,15 +178,6 @@
       "ticket_url": "https://tiyatrolar.com.tr/tiyatro-bilet/98lik-kiyamet",
       "sessions": [
         {
-          "date": "2026-12-06",
-          "weekday_tr": "Pazar",
-          "time": "20:30",
-          "venue": "Alan Kadıköy",
-          "city": "İstanbul",
-          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/alan-kadikoy",
-          "first_seen": "2026-11-03T11:29:17+00:00"
-        },
-        {
           "date": "2026-12-19",
           "weekday_tr": "Cumartesi",
           "time": "20:30",
@@ -203,6 +194,15 @@
           "city": "İstanbul",
           "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/moda-sahnesi",
           "first_seen": "2026-10-29T10:35:01+00:00"
+        },
+        {
+          "date": "2027-01-11",
+          "weekday_tr": "Pazartesi",
+          "time": "20:30",
+          "venue": "Alan Kadıköy",
+          "city": "İstanbul",
+          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/alan-kadikoy",
+          "first_seen": "2026-12-07T14:27:41+00:00"
         }
       ],
       "error": null
@@ -248,15 +248,6 @@
       "image": "https://tiyatrolar.com.tr/files/activity/i/iki-kent-arasinda-bir-bar-masasinda/image/iki-kent-arasinda-bir-bar-masasinda.jpg",
       "ticket_url": "https://tiyatrolar.com.tr/tiyatro-bilet/iki-kent-arasinda-bir-bar-masasinda",
       "sessions": [
-        {
-          "date": "2026-12-06",
-          "weekday_tr": "Pazar",
-          "time": "20:30",
-          "venue": "Ziba",
-          "city": "İstanbul",
-          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/ziba",
-          "first_seen": "2026-10-12T11:28:24+00:00"
-        },
         {
           "date": "2027-01-10",
           "weekday_tr": "Pazar",
