@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T14:27:41+00:00",
+  "updated_at": "2026-12-08T15:01:22+00:00",
   "plays": [
     {
       "url": "https://tiyatrolar.com.tr/tiyatro/monologlar-muzesi-pavyon",
@@ -748,15 +748,6 @@
       "image": "https://tiyatrolar.com.tr/files/activity/h/harika-seyler-listesi/image/harika-seyler-listesi.jpg",
       "ticket_url": "https://tiyatrolar.com.tr/tiyatro-bilet/harika-seyler-listesi",
       "sessions": [
-        {
-          "date": "2026-12-07",
-          "weekday_tr": "Pazartesi",
-          "time": "20:30",
-          "venue": "Fiba Salon İKSV",
-          "city": "İstanbul",
-          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/salon-iksv",
-          "first_seen": "2026-11-04T11:45:29+00:00"
-        },
         {
           "date": "2027-01-28",
           "weekday_tr": "Perşembe",
