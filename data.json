@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T15:01:22+00:00",
+  "updated_at": "2026-12-09T17:31:18+00:00",
   "plays": [
     {
       "url": "https://tiyatrolar.com.tr/tiyatro/monologlar-muzesi-pavyon",
@@ -273,17 +273,7 @@
       "title": "Leke",
       "image": "https://tiyatrolar.com.tr/files/activity/l/leke/image/leke.jpg",
       "ticket_url": "https://tiyatrolar.com.tr/tiyatro/leke",
-      "sessions": [
-        {
-          "date": "2026-12-08",
-          "weekday_tr": "Salı",
-          "time": "20:30",
-          "venue": "",
-          "city": "",
-          "venue_url": "",
-          "first_seen": "2026-12-02T18:27:53+00:00"
-        }
-      ],
+      "sessions": [],
       "error": null
     },
     {
@@ -749,6 +739,24 @@
       "ticket_url": "https://tiyatrolar.com.tr/tiyatro-bilet/harika-seyler-listesi",
       "sessions": [
         {
+          "date": "2027-01-16",
+          "weekday_tr": "Cumartesi",
+          "time": "19:00",
+          "venue": "Alan Kadıköy",
+          "city": "İstanbul",
+          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/alan-kadikoy",
+          "first_seen": "2026-12-09T17:31:18+00:00"
+        },
+        {
+          "date": "2027-01-16",
+          "weekday_tr": "Cumartesi",
+          "time": "21:00",
+          "venue": "Alan Kadıköy",
+          "city": "İstanbul",
+          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/alan-kadikoy",
+          "first_seen": "2026-12-09T17:31:18+00:00"
+        },
+        {
           "date": "2027-01-28",
           "weekday_tr": "Perşembe",
           "time": "20:30",
@@ -766,15 +774,6 @@
       "image": "https://tiyatrolar.com.tr/files/activity/k/kel-diva/image/kel-diva.jpg",
       "ticket_url": "https://tiyatrolar.com.tr/tiyatro/kel-diva",
       "sessions": [
-        {
-          "date": "2026-12-08",
-          "weekday_tr": "Salı",
-          "time": "20:00",
-          "venue": "Şahinbey Kongre ve Sanat Merkezi",
-          "city": "Gaziantep",
-          "venue_url": "https://tiyatrolar.com.tr/sahne/gaziantep/sahinbey-kongre-ve-sanat-merkezi",
-          "first_seen": "2026-10-22T11:12:05+00:00"
-        },
         {
           "date": "2026-12-10",
           "weekday_tr": "Perşembe",
