@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T19:03:57+00:00",
+  "updated_at": "2026-12-11T20:18:19+00:00",
   "plays": [
     {
       "url": "https://tiyatrolar.com.tr/tiyatro/monologlar-muzesi-pavyon",
@@ -65,10 +65,10 @@
           "date": "2027-01-18",
           "weekday_tr": "Pazartesi",
           "time": "20:30",
-          "venue": "",
-          "city": "",
-          "venue_url": "",
-          "first_seen": "2026-11-27T13:20:04+00:00"
+          "venue": "Monologlar Müzesi",
+          "city": "İstanbul",
+          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/monologlar-muzesi",
+          "first_seen": "2026-12-11T20:18:19+00:00"
         },
         {
           "date": "2027-01-21",
@@ -83,10 +83,10 @@
           "date": "2027-01-23",
           "weekday_tr": "Cumartesi",
           "time": "20:30",
-          "venue": "Monologlar Müzesi",
-          "city": "İstanbul",
-          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/monologlar-muzesi",
-          "first_seen": "2026-12-05T12:48:01+00:00"
+          "venue": "",
+          "city": "",
+          "venue_url": "",
+          "first_seen": "2026-12-11T20:18:19+00:00"
         },
         {
           "date": "2027-02-08",
@@ -125,15 +125,6 @@
       "ticket_url": "https://tiyatrolar.com.tr/tiyatro-bilet/tebdil",
       "sessions": [
         {
-          "date": "2026-12-11",
-          "weekday_tr": "Cuma",
-          "time": "20:30",
-          "venue": "Perispri Art Gallery",
-          "city": "İstanbul",
-          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/perispri",
-          "first_seen": "2026-11-13T11:43:49+00:00"
-        },
-        {
           "date": "2026-12-18",
           "weekday_tr": "Cuma",
           "time": "20:30",
@@ -155,37 +146,37 @@
           "date": "2027-01-09",
           "weekday_tr": "Cumartesi",
           "time": "20:30",
-          "venue": "",
-          "city": "",
-          "venue_url": "",
-          "first_seen": "2026-12-10T19:03:57+00:00"
+          "venue": "Perispri Art Gallery",
+          "city": "İstanbul",
+          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/perispri",
+          "first_seen": "2026-12-11T20:18:19+00:00"
         },
         {
           "date": "2027-01-15",
           "weekday_tr": "Cuma",
           "time": "20:30",
-          "venue": "",
-          "city": "",
-          "venue_url": "",
-          "first_seen": "2026-12-10T19:03:57+00:00"
+          "venue": "Perispri Art Gallery",
+          "city": "İstanbul",
+          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/perispri",
+          "first_seen": "2026-12-11T20:18:19+00:00"
         },
         {
           "date": "2027-01-29",
           "weekday_tr": "Cuma",
           "time": "20:30",
-          "venue": "",
-          "city": "",
-          "venue_url": "",
-          "first_seen": "2026-12-10T19:03:57+00:00"
+          "venue": "Perispri Art Gallery",
+          "city": "İstanbul",
+          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/perispri",
+          "first_seen": "2026-12-11T20:18:19+00:00"
         },
         {
           "date": "2027-01-30",
           "weekday_tr": "Cumartesi",
           "time": "20:30",
-          "venue": "",
-          "city": "",
-          "venue_url": "",
-          "first_seen": "2026-12-10T19:03:57+00:00"
+          "venue": "Perispri Art Gallery",
+          "city": "İstanbul",
+          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/perispri",
+          "first_seen": "2026-12-11T20:18:19+00:00"
         }
       ],
       "error": null
