@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T19:06:42+00:00",
+  "updated_at": "2026-12-13T18:41:14+00:00",
   "plays": [
     {
       "url": "https://tiyatrolar.com.tr/tiyatro/monologlar-muzesi-pavyon",
@@ -65,10 +65,10 @@
           "date": "2027-01-18",
           "weekday_tr": "Pazartesi",
           "time": "20:30",
-          "venue": "Monologlar Müzesi",
-          "city": "İstanbul",
-          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/monologlar-muzesi",
-          "first_seen": "2026-12-11T20:18:19+00:00"
+          "venue": "",
+          "city": "",
+          "venue_url": "",
+          "first_seen": "2026-12-13T18:41:14+00:00"
         },
         {
           "date": "2027-01-21",
