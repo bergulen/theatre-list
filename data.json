@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-14T20:14:23+00:00",
+  "updated_at": "2026-12-15T23:56:52+00:00",
   "plays": [
     {
       "url": "https://tiyatrolar.com.tr/tiyatro/monologlar-muzesi-pavyon",
       "title": "Monologlar Müzesi Pavyon",
-      "image": "https://tiyatrolar.com.tr/files/activity/m/monologlar-muzesi-pavyon/image/monologlar-muzesi-pavyon.jpg",
+      "image": "https://tiyatrolar.com.tr/files/activity/m/monologlar-muzesi-pavyon/image/monologlar-muzesi-pavyon.jpg?v=1789658726",
       "ticket_url": "https://tiyatrolar.com.tr/tiyatro-bilet/monologlar-muzesi-pavyon",
       "sessions": [
         {
@@ -121,7 +121,7 @@
     {
       "url": "https://tiyatrolar.com.tr/tiyatro/tebdil",
       "title": "Tebdil",
-      "image": "https://tiyatrolar.com.tr/files/activity/t/tebdil/image/tebdil.jpg",
+      "image": "https://tiyatrolar.com.tr/files/activity/t/tebdil/image/tebdil.jpg?v=1796309334",
       "ticket_url": "https://tiyatrolar.com.tr/tiyatro-bilet/tebdil",
       "sessions": [
         {
@@ -184,7 +184,7 @@
     {
       "url": "https://tiyatrolar.com.tr/tiyatro/tut-elimden-rovni",
       "title": "Tut Elimden Rovni",
-      "image": "https://tiyatrolar.com.tr/files/activity/t/tut-elimden-rovni/image/tut-elimden-rovni.jpg",
+      "image": "https://tiyatrolar.com.tr/files/activity/t/tut-elimden-rovni/image/tut-elimden-rovni.jpg?v=1747057991",
       "ticket_url": "https://tiyatrolar.com.tr/tiyatro/tut-elimden-rovni",
       "sessions": [],
       "error": null
@@ -192,7 +192,7 @@
     {
       "url": "https://tiyatrolar.com.tr/tiyatro/donme-dolap-4",
       "title": "Dönme Dolap",
-      "image": "https://tiyatrolar.com.tr/files/activity/d/donme-dolap-4/image/donme-dolap-4.jpg",
+      "image": "https://tiyatrolar.com.tr/files/activity/d/donme-dolap-4/image/donme-dolap-4.jpg?v=1776682636",
       "ticket_url": "https://tiyatrolar.com.tr/tiyatro-bilet/donme-dolap-4",
       "sessions": [
         {
@@ -214,6 +214,15 @@
           "first_seen": "2026-12-04T04:53:54+00:00"
         },
         {
+          "date": "2027-01-26",
+          "weekday_tr": "Salı",
+          "time": "20:30",
+          "venue": "istos sahne aznavur",
+          "city": "İstanbul",
+          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/istos-sahne-aznavur",
+          "first_seen": "2026-12-15T23:56:52+00:00"
+        },
+        {
           "date": "2027-02-12",
           "weekday_tr": "Cuma",
           "time": "20:30",
@@ -228,7 +237,7 @@
     {
       "url": "https://tiyatrolar.com.tr/tiyatro/98lik-kiyamet",
       "title": "9/8'lik Kıyamet",
-      "image": "https://tiyatrolar.com.tr/files/activity/9/98lik-kiyamet/image/98lik-kiyamet.jpg",
+      "image": "https://tiyatrolar.com.tr/files/activity/9/98lik-kiyamet/image/98lik-kiyamet.jpg?v=1776866812",
       "ticket_url": "https://tiyatrolar.com.tr/tiyatro-bilet/98lik-kiyamet",
       "sessions": [
         {
@@ -264,7 +273,7 @@
     {
       "url": "https://tiyatrolar.com.tr/tiyatro/sevgi-soysal-yasamakta-israr-ediyor",
       "title": "Sevgi Soysal Yaşamakta Israr Ediyor",
-      "image": "https://tiyatrolar.com.tr/files/activity/s/sevgi-soysal-yasamakta-israr-ediyor/image/sevgi-soysal-yasamakta-israr-ediyor.jpg",
+      "image": "https://tiyatrolar.com.tr/files/activity/s/sevgi-soysal-yasamakta-israr-ediyor/image/sevgi-soysal-yasamakta-israr-ediyor.jpg?v=1759146532",
       "ticket_url": "https://tiyatrolar.com.tr/tiyatro-bilet/sevgi-soysal-yasamakta-israr-ediyor",
       "sessions": [
         {
@@ -282,7 +291,7 @@
     {
       "url": "https://tiyatrolar.com.tr/tiyatro/mori",
       "title": "Mori",
-      "image": "https://tiyatrolar.com.tr/files/activity/m/mori/image/mori.jpg",
+      "image": "https://tiyatrolar.com.tr/files/activity/m/mori/image/mori.jpg?v=1729082470",
       "ticket_url": "https://tiyatrolar.com.tr/tiyatro/mori",
       "sessions": [],
       "error": null
@@ -290,7 +299,7 @@
     {
       "url": "https://tiyatrolar.com.tr/tiyatro/iki-kent-arasinda-bir-bar-masasinda",
       "title": "İki Kent Arasında Bir Bar Masasında",
-      "image": "https://tiyatrolar.com.tr/files/activity/i/iki-kent-arasinda-bir-bar-masasinda/image/iki-kent-arasinda-bir-bar-masasinda.jpg",
+      "image": "https://tiyatrolar.com.tr/files/activity/i/iki-kent-arasinda-bir-bar-masasinda/image/iki-kent-arasinda-bir-bar-masasinda.jpg?v=1733223042",
       "ticket_url": "https://tiyatrolar.com.tr/tiyatro-bilet/iki-kent-arasinda-bir-bar-masasinda",
       "sessions": [
         {
@@ -308,7 +317,7 @@
     {
       "url": "https://tiyatrolar.com.tr/tiyatro/yas-dedigin",
       "title": "Yaş Dediğin",
-      "image": "https://tiyatrolar.com.tr/files/activity/y/yas-dedigin/image/yas-dedigin.jpg",
+      "image": "https://tiyatrolar.com.tr/files/activity/y/yas-dedigin/image/yas-dedigin.jpg?v=1771409945",
       "ticket_url": "https://tiyatrolar.com.tr/tiyatro/yas-dedigin",
       "sessions": [],
       "error": null
@@ -316,7 +325,7 @@
     {
       "url": "https://tiyatrolar.com.tr/tiyatro/leke",
       "title": "Leke",
-      "image": "https://tiyatrolar.com.tr/files/activity/l/leke/image/leke.jpg",
+      "image": "https://tiyatrolar.com.tr/files/activity/l/leke/image/leke.jpg?v=1766047716",
       "ticket_url": "https://tiyatrolar.com.tr/tiyatro/leke",
       "sessions": [],
       "error": null
@@ -324,7 +333,7 @@
     {
       "url": "https://tiyatrolar.com.tr/tiyatro/kirildigimiz-yerde-bi-bosluk",
       "title": "Kırıldığımız Yerde Bi' Boşluk",
-      "image": "https://tiyatrolar.com.tr/files/activity/k/kirildigimiz-yerde-bi-bosluk/image/kirildigimiz-yerde-bi-bosluk.jpg",
+      "image": "https://tiyatrolar.com.tr/files/activity/k/kirildigimiz-yerde-bi-bosluk/image/kirildigimiz-yerde-bi-bosluk.jpg?v=1772546442",
       "ticket_url": "https://tiyatrolar.com.tr/tiyatro-bilet/kirildigimiz-yerde-bi-bosluk",
       "sessions": [
         {
@@ -335,6 +344,15 @@
           "city": "İstanbul",
           "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/fitas-sahnesi",
           "first_seen": "2026-11-24T14:25:33+00:00"
+        },
+        {
+          "date": "2027-01-29",
+          "weekday_tr": "Cuma",
+          "time": "20:30",
+          "venue": "Dormen Sahnesi",
+          "city": "İstanbul",
+          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/dormen-sahnesi",
+          "first_seen": "2026-12-15T23:56:52+00:00"
         }
       ],
       "error": null
@@ -630,7 +648,7 @@
     {
       "url": "https://tiyatrolar.com.tr/tiyatro/babamin-kelimeleriyle",
       "title": "Babamın Kelimeleriyle",
-      "image": "https://tiyatrolar.com.tr/files/activity/b/babamin-kelimeleriyle/image/babamin-kelimeleriyle.jpg",
+      "image": "https://tiyatrolar.com.tr/files/activity/b/babamin-kelimeleriyle/image/babamin-kelimeleriyle.jpg?v=1702555291",
       "ticket_url": "https://tiyatrolar.com.tr/tiyatro/babamin-kelimeleriyle",
       "sessions": [],
       "error": null
@@ -638,7 +656,7 @@
     {
       "url": "https://tiyatrolar.com.tr/tiyatro/bence-katil-oldurdu",
       "title": "Bence Katil Öldürdü",
-      "image": "https://tiyatrolar.com.tr/files/activity/b/bence-katil-oldurdu/image/bence-katil-oldurdu.jpg",
+      "image": "https://tiyatrolar.com.tr/files/activity/b/bence-katil-oldurdu/image/bence-katil-oldurdu.jpg?v=1783688657",
       "ticket_url": "https://tiyatrolar.com.tr/tiyatro/bence-katil-oldurdu",
       "sessions": [
         {
@@ -674,7 +692,7 @@
     {
       "url": "https://tiyatrolar.com.tr/tiyatro/aslinda-kasik-yok",
       "title": "Aslında Kaşık Yok",
-      "image": "https://tiyatrolar.com.tr/files/activity/a/aslinda-kasik-yok/image/aslinda-kasik-yok.jpg",
+      "image": "https://tiyatrolar.com.tr/files/activity/a/aslinda-kasik-yok/image/aslinda-kasik-yok.jpg?v=1790869685",
       "ticket_url": "https://tiyatrolar.com.tr/tiyatro/aslinda-kasik-yok",
       "sessions": [
         {
@@ -701,7 +719,7 @@
     {
       "url": "https://tiyatrolar.com.tr/tiyatro/cingene-boksor-1",
       "title": "Çingene Boksör",
-      "image": "https://tiyatrolar.com.tr/files/activity/c/cingene-boksor-1/image/cingene-boksor-1.jpg",
+      "image": "https://tiyatrolar.com.tr/files/activity/c/cingene-boksor-1/image/cingene-boksor-1.jpg?v=1742473308",
       "ticket_url": "https://tiyatrolar.com.tr/tiyatro/cingene-boksor-1",
       "sessions": [],
       "error": null
@@ -709,7 +727,7 @@
     {
       "url": "https://tiyatrolar.com.tr/tiyatro/oylece-durur-zaman",
       "title": "Öylece Durur Zaman",
-      "image": "https://tiyatrolar.com.tr/files/activity/o/oylece-durur-zaman/image/oylece-durur-zaman.jpg",
+      "image": "https://tiyatrolar.com.tr/files/activity/o/oylece-durur-zaman/image/oylece-durur-zaman.jpg?v=1771593117",
       "ticket_url": "https://tiyatrolar.com.tr/tiyatro/oylece-durur-zaman",
       "sessions": [
         {
@@ -772,7 +790,7 @@
     {
       "url": "https://tiyatrolar.com.tr/tiyatro/yoldan-cikan-oyun-3",
       "title": "Yoldan Çıkan Oyun",
-      "image": "https://tiyatrolar.com.tr/files/activity/y/yoldan-cikan-oyun-3/image/yoldan-cikan-oyun-3.jpg",
+      "image": "https://tiyatrolar.com.tr/files/activity/y/yoldan-cikan-oyun-3/image/yoldan-cikan-oyun-3.jpg?v=1744031917",
       "ticket_url": "https://tiyatrolar.com.tr/tiyatro/yoldan-cikan-oyun-3",
       "sessions": [],
       "error": null
@@ -780,7 +798,7 @@
     {
       "url": "https://tiyatrolar.com.tr/tiyatro/harika-seyler-listesi",
       "title": "Harika Şeyler Listesi",
-      "image": "https://tiyatrolar.com.tr/files/activity/h/harika-seyler-listesi/image/harika-seyler-listesi.jpg",
+      "image": "https://tiyatrolar.com.tr/files/activity/h/harika-seyler-listesi/image/harika-seyler-listesi.jpg?v=1637313866",
       "ticket_url": "https://tiyatrolar.com.tr/tiyatro-bilet/harika-seyler-listesi",
       "sessions": [
         {
@@ -816,7 +834,7 @@
     {
       "url": "https://tiyatrolar.com.tr/tiyatro/kel-diva",
       "title": "Kel Diva",
-      "image": "https://tiyatrolar.com.tr/files/activity/k/kel-diva/image/kel-diva.jpg",
+      "image": "https://tiyatrolar.com.tr/files/activity/k/kel-diva/image/kel-diva.jpg?v=1791819709",
       "ticket_url": "https://tiyatrolar.com.tr/tiyatro/kel-diva",
       "sessions": [
         {
@@ -861,7 +879,7 @@
     {
       "url": "https://tiyatrolar.com.tr/tiyatro/saksakcilar",
       "title": "Şakşakçılar",
-      "image": "https://tiyatrolar.com.tr/files/activity/s/saksakcilar/image/saksakcilar.jpg",
+      "image": "https://tiyatrolar.com.tr/files/activity/s/saksakcilar/image/saksakcilar.jpg?v=1792762125",
       "ticket_url": "https://tiyatrolar.com.tr/tiyatro/saksakcilar",
       "sessions": [
         {
