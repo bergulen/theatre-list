@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T23:56:52+00:00",
+  "updated_at": "2026-12-16T14:58:30+00:00",
   "plays": [
     {
       "url": "https://tiyatrolar.com.tr/tiyatro/monologlar-muzesi-pavyon",
@@ -733,15 +733,6 @@
         {
           "date": "2026-12-16",
           "weekday_tr": "Çarşamba",
-          "time": "15:00",
-          "venue": "Müze Gazhane",
-          "city": "İstanbul",
-          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/muze-gazhane",
-          "first_seen": "2026-11-19T12:20:01+00:00"
-        },
-        {
-          "date": "2026-12-16",
-          "weekday_tr": "Çarşamba",
           "time": "20:00",
           "venue": "Müze Gazhane",
           "city": "İstanbul",
@@ -890,6 +881,15 @@
           "city": "İstanbul",
           "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/oyun-atolyesi",
           "first_seen": "2026-12-02T18:27:53+00:00"
+        },
+        {
+          "date": "2027-01-15",
+          "weekday_tr": "Cuma",
+          "time": "20:30",
+          "venue": "Merinos Atatürk Kongre ve Kültür Merkezi",
+          "city": "Bursa",
+          "venue_url": "https://tiyatrolar.com.tr/sahne/bursa/merinos-ataturk-kongre-ve-kultur-merkezi",
+          "first_seen": "2026-12-16T14:58:30+00:00"
         }
       ],
       "error": null
