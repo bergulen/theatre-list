@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T10:41:53+00:00",
+  "updated_at": "2026-12-18T10:11:47+00:00",
   "plays": [
     {
       "url": "https://tiyatrolar.com.tr/tiyatro/monologlar-muzesi-pavyon",
@@ -712,6 +712,33 @@
           "city": "İstanbul",
           "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/mecidiyekoy-buyuk-sahne",
           "first_seen": "2026-12-01T22:05:01+00:00"
+        },
+        {
+          "date": "2027-01-02",
+          "weekday_tr": "Cumartesi",
+          "time": "20:00",
+          "venue": "Mecidiyeköy Büyük Sahne",
+          "city": "İstanbul",
+          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/mecidiyekoy-buyuk-sahne",
+          "first_seen": "2026-12-18T10:11:47+00:00"
+        },
+        {
+          "date": "2027-01-03",
+          "weekday_tr": "Pazar",
+          "time": "15:00",
+          "venue": "Mecidiyeköy Büyük Sahne",
+          "city": "İstanbul",
+          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/mecidiyekoy-buyuk-sahne",
+          "first_seen": "2026-12-18T10:11:47+00:00"
+        },
+        {
+          "date": "2027-01-03",
+          "weekday_tr": "Pazar",
+          "time": "20:00",
+          "venue": "Mecidiyeköy Büyük Sahne",
+          "city": "İstanbul",
+          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/mecidiyekoy-buyuk-sahne",
+          "first_seen": "2026-12-18T10:11:47+00:00"
         }
       ],
       "error": null
@@ -730,15 +757,6 @@
       "image": "https://tiyatrolar.com.tr/files/activity/o/oylece-durur-zaman/image/oylece-durur-zaman.jpg?v=1771593117",
       "ticket_url": "https://tiyatrolar.com.tr/tiyatro/oylece-durur-zaman",
       "sessions": [
-        {
-          "date": "2026-12-17",
-          "weekday_tr": "Perşembe",
-          "time": "20:00",
-          "venue": "Müze Gazhane",
-          "city": "İstanbul",
-          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/muze-gazhane",
-          "first_seen": "2026-11-19T12:20:01+00:00"
-        },
         {
           "date": "2026-12-18",
           "weekday_tr": "Cuma",
@@ -819,15 +837,6 @@
       "image": "https://tiyatrolar.com.tr/files/activity/k/kel-diva/image/kel-diva.jpg?v=1791819709",
       "ticket_url": "https://tiyatrolar.com.tr/tiyatro/kel-diva",
       "sessions": [
-        {
-          "date": "2026-12-17",
-          "weekday_tr": "Perşembe",
-          "time": "20:30",
-          "venue": "Oyun Atölyesi",
-          "city": "İstanbul",
-          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/oyun-atolyesi",
-          "first_seen": "2026-11-17T12:38:41+00:00"
-        },
         {
           "date": "2027-01-04",
           "weekday_tr": "Pazartesi",
