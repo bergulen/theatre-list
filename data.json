@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T10:11:47+00:00",
+  "updated_at": "2026-12-19T09:45:11+00:00",
   "plays": [
     {
       "url": "https://tiyatrolar.com.tr/tiyatro/monologlar-muzesi-pavyon",
@@ -124,15 +124,6 @@
       "image": "https://tiyatrolar.com.tr/files/activity/t/tebdil/image/tebdil.jpg?v=1796309334",
       "ticket_url": "https://tiyatrolar.com.tr/tiyatro-bilet/tebdil",
       "sessions": [
-        {
-          "date": "2026-12-18",
-          "weekday_tr": "Cuma",
-          "time": "20:30",
-          "venue": "Alan Kadıköy",
-          "city": "İstanbul",
-          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/alan-kadikoy",
-          "first_seen": "2026-11-13T11:43:49+00:00"
-        },
         {
           "date": "2026-12-19",
           "weekday_tr": "Cumartesi",
@@ -757,15 +748,6 @@
       "image": "https://tiyatrolar.com.tr/files/activity/o/oylece-durur-zaman/image/oylece-durur-zaman.jpg?v=1771593117",
       "ticket_url": "https://tiyatrolar.com.tr/tiyatro/oylece-durur-zaman",
       "sessions": [
-        {
-          "date": "2026-12-18",
-          "weekday_tr": "Cuma",
-          "time": "20:00",
-          "venue": "Müze Gazhane",
-          "city": "İstanbul",
-          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/muze-gazhane",
-          "first_seen": "2026-11-19T12:20:01+00:00"
-        },
         {
           "date": "2026-12-19",
           "weekday_tr": "Cumartesi",
