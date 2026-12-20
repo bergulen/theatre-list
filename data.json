@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T09:45:11+00:00",
+  "updated_at": "2026-12-20T09:50:04+00:00",
   "plays": [
     {
       "url": "https://tiyatrolar.com.tr/tiyatro/monologlar-muzesi-pavyon",
@@ -125,15 +125,6 @@
       "ticket_url": "https://tiyatrolar.com.tr/tiyatro-bilet/tebdil",
       "sessions": [
         {
-          "date": "2026-12-19",
-          "weekday_tr": "Cumartesi",
-          "time": "20:30",
-          "venue": "Perispri Art Gallery",
-          "city": "İstanbul",
-          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/perispri",
-          "first_seen": "2026-11-13T11:43:49+00:00"
-        },
-        {
           "date": "2027-01-09",
           "weekday_tr": "Cumartesi",
           "time": "20:30",
@@ -231,15 +222,6 @@
       "image": "https://tiyatrolar.com.tr/files/activity/9/98lik-kiyamet/image/98lik-kiyamet.jpg?v=1776866812",
       "ticket_url": "https://tiyatrolar.com.tr/tiyatro-bilet/98lik-kiyamet",
       "sessions": [
-        {
-          "date": "2026-12-19",
-          "weekday_tr": "Cumartesi",
-          "time": "20:30",
-          "venue": "Sahne Pulchérie",
-          "city": "İstanbul",
-          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/sahne-pulchrie",
-          "first_seen": "2026-11-03T11:29:17+00:00"
-        },
         {
           "date": "2026-12-27",
           "weekday_tr": "Pazar",
@@ -747,26 +729,7 @@
       "title": "Öylece Durur Zaman",
       "image": "https://tiyatrolar.com.tr/files/activity/o/oylece-durur-zaman/image/oylece-durur-zaman.jpg?v=1771593117",
       "ticket_url": "https://tiyatrolar.com.tr/tiyatro/oylece-durur-zaman",
-      "sessions": [
-        {
-          "date": "2026-12-19",
-          "weekday_tr": "Cumartesi",
-          "time": "15:00",
-          "venue": "Müze Gazhane",
-          "city": "İstanbul",
-          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/muze-gazhane",
-          "first_seen": "2026-11-19T12:20:01+00:00"
-        },
-        {
-          "date": "2026-12-19",
-          "weekday_tr": "Cumartesi",
-          "time": "20:00",
-          "venue": "Müze Gazhane",
-          "city": "İstanbul",
-          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/muze-gazhane",
-          "first_seen": "2026-11-19T12:20:01+00:00"
-        }
-      ],
+      "sessions": [],
       "error": null
     },
     {
