@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T11:23:37+00:00",
+  "updated_at": "2026-12-22T10:55:12+00:00",
   "plays": [
     {
       "url": "https://tiyatrolar.com.tr/tiyatro/monologlar-muzesi-pavyon",
@@ -7,15 +7,6 @@
       "image": "https://tiyatrolar.com.tr/files/activity/m/monologlar-muzesi-pavyon/image/monologlar-muzesi-pavyon.jpg?v=1789658726",
       "ticket_url": "https://tiyatrolar.com.tr/tiyatro-bilet/monologlar-muzesi-pavyon",
       "sessions": [
-        {
-          "date": "2026-12-21",
-          "weekday_tr": "Pazartesi",
-          "time": "20:30",
-          "venue": "",
-          "city": "",
-          "venue_url": "",
-          "first_seen": "2026-10-30T10:36:13+00:00"
-        },
         {
           "date": "2026-12-24",
           "weekday_tr": "Perşembe",
@@ -92,10 +83,10 @@
           "date": "2027-02-08",
           "weekday_tr": "Pazartesi",
           "time": "20:30",
-          "venue": "Monologlar Müzesi",
-          "city": "İstanbul",
-          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/monologlar-muzesi",
-          "first_seen": "2026-12-10T19:03:57+00:00"
+          "venue": "",
+          "city": "",
+          "venue_url": "",
+          "first_seen": "2026-12-22T10:55:12+00:00"
         },
         {
           "date": "2027-02-11",
@@ -728,7 +719,62 @@
       "title": "Yoldan Çıkan Oyun",
       "image": "https://tiyatrolar.com.tr/files/activity/y/yoldan-cikan-oyun-3/image/yoldan-cikan-oyun-3.jpg?v=1744031917",
       "ticket_url": "https://tiyatrolar.com.tr/tiyatro/yoldan-cikan-oyun-3",
-      "sessions": [],
+      "sessions": [
+        {
+          "date": "2027-01-06",
+          "weekday_tr": "Çarşamba",
+          "time": "15:00",
+          "venue": "Üsküdar Musahipzade Celal Sahnesi",
+          "city": "İstanbul",
+          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/uskudar-musahipzade-cell-sahnesi",
+          "first_seen": "2026-12-22T10:55:12+00:00"
+        },
+        {
+          "date": "2027-01-06",
+          "weekday_tr": "Çarşamba",
+          "time": "20:00",
+          "venue": "Üsküdar Musahipzade Celal Sahnesi",
+          "city": "İstanbul",
+          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/uskudar-musahipzade-cell-sahnesi",
+          "first_seen": "2026-12-22T10:55:12+00:00"
+        },
+        {
+          "date": "2027-01-07",
+          "weekday_tr": "Perşembe",
+          "time": "20:00",
+          "venue": "Üsküdar Musahipzade Celal Sahnesi",
+          "city": "İstanbul",
+          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/uskudar-musahipzade-cell-sahnesi",
+          "first_seen": "2026-12-22T10:55:12+00:00"
+        },
+        {
+          "date": "2027-01-08",
+          "weekday_tr": "Cuma",
+          "time": "20:00",
+          "venue": "Üsküdar Musahipzade Celal Sahnesi",
+          "city": "İstanbul",
+          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/uskudar-musahipzade-cell-sahnesi",
+          "first_seen": "2026-12-22T10:55:12+00:00"
+        },
+        {
+          "date": "2027-01-09",
+          "weekday_tr": "Cumartesi",
+          "time": "15:00",
+          "venue": "Üsküdar Musahipzade Celal Sahnesi",
+          "city": "İstanbul",
+          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/uskudar-musahipzade-cell-sahnesi",
+          "first_seen": "2026-12-22T10:55:12+00:00"
+        },
+        {
+          "date": "2027-01-09",
+          "weekday_tr": "Cumartesi",
+          "time": "20:00",
+          "venue": "Üsküdar Musahipzade Celal Sahnesi",
+          "city": "İstanbul",
+          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/uskudar-musahipzade-cell-sahnesi",
+          "first_seen": "2026-12-22T10:55:12+00:00"
+        }
+      ],
       "error": null
     },
     {
