@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T10:55:12+00:00",
+  "updated_at": "2026-12-23T11:03:29+00:00",
   "plays": [
     {
       "url": "https://tiyatrolar.com.tr/tiyatro/monologlar-muzesi-pavyon",
@@ -92,10 +92,10 @@
           "date": "2027-02-11",
           "weekday_tr": "Perşembe",
           "time": "20:30",
-          "venue": "Monologlar Müzesi",
-          "city": "İstanbul",
-          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/monologlar-muzesi",
-          "first_seen": "2026-12-10T19:03:57+00:00"
+          "venue": "",
+          "city": "",
+          "venue_url": "",
+          "first_seen": "2026-12-23T11:03:29+00:00"
         },
         {
           "date": "2027-02-15",
@@ -105,6 +105,33 @@
           "city": "İstanbul",
           "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/monologlar-muzesi",
           "first_seen": "2026-12-10T19:03:57+00:00"
+        },
+        {
+          "date": "2027-02-18",
+          "weekday_tr": "Perşembe",
+          "time": "20:30",
+          "venue": "Monologlar Müzesi",
+          "city": "İstanbul",
+          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/monologlar-muzesi",
+          "first_seen": "2026-12-23T11:03:29+00:00"
+        },
+        {
+          "date": "2027-02-22",
+          "weekday_tr": "Pazartesi",
+          "time": "20:30",
+          "venue": "Monologlar Müzesi",
+          "city": "İstanbul",
+          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/monologlar-muzesi",
+          "first_seen": "2026-12-23T11:03:29+00:00"
+        },
+        {
+          "date": "2027-02-25",
+          "weekday_tr": "Perşembe",
+          "time": "20:30",
+          "venue": "Monologlar Müzesi",
+          "city": "İstanbul",
+          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/monologlar-muzesi",
+          "first_seen": "2026-12-23T11:03:29+00:00"
         }
       ],
       "error": null
@@ -711,7 +738,62 @@
       "title": "Öylece Durur Zaman",
       "image": "https://tiyatrolar.com.tr/files/activity/o/oylece-durur-zaman/image/oylece-durur-zaman.jpg?v=1771593117",
       "ticket_url": "https://tiyatrolar.com.tr/tiyatro/oylece-durur-zaman",
-      "sessions": [],
+      "sessions": [
+        {
+          "date": "2027-01-27",
+          "weekday_tr": "Çarşamba",
+          "time": "15:00",
+          "venue": "Üsküdar Musahipzade Celal Sahnesi",
+          "city": "İstanbul",
+          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/uskudar-musahipzade-cell-sahnesi",
+          "first_seen": "2026-12-23T11:03:29+00:00"
+        },
+        {
+          "date": "2027-01-27",
+          "weekday_tr": "Çarşamba",
+          "time": "20:00",
+          "venue": "Üsküdar Musahipzade Celal Sahnesi",
+          "city": "İstanbul",
+          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/uskudar-musahipzade-cell-sahnesi",
+          "first_seen": "2026-12-23T11:03:29+00:00"
+        },
+        {
+          "date": "2027-01-28",
+          "weekday_tr": "Perşembe",
+          "time": "20:00",
+          "venue": "Üsküdar Musahipzade Celal Sahnesi",
+          "city": "İstanbul",
+          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/uskudar-musahipzade-cell-sahnesi",
+          "first_seen": "2026-12-23T11:03:29+00:00"
+        },
+        {
+          "date": "2027-01-29",
+          "weekday_tr": "Cuma",
+          "time": "20:00",
+          "venue": "Üsküdar Musahipzade Celal Sahnesi",
+          "city": "İstanbul",
+          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/uskudar-musahipzade-cell-sahnesi",
+          "first_seen": "2026-12-23T11:03:29+00:00"
+        },
+        {
+          "date": "2027-01-30",
+          "weekday_tr": "Cumartesi",
+          "time": "15:00",
+          "venue": "Üsküdar Musahipzade Celal Sahnesi",
+          "city": "İstanbul",
+          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/uskudar-musahipzade-cell-sahnesi",
+          "first_seen": "2026-12-23T11:03:29+00:00"
+        },
+        {
+          "date": "2027-01-30",
+          "weekday_tr": "Cumartesi",
+          "time": "20:00",
+          "venue": "Üsküdar Musahipzade Celal Sahnesi",
+          "city": "İstanbul",
+          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/uskudar-musahipzade-cell-sahnesi",
+          "first_seen": "2026-12-23T11:03:29+00:00"
+        }
+      ],
       "error": null
     },
     {
@@ -836,6 +918,24 @@
           "city": "İstanbul",
           "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/oyun-atolyesi",
           "first_seen": "2026-12-02T18:27:53+00:00"
+        },
+        {
+          "date": "2027-01-25",
+          "weekday_tr": "Pazartesi",
+          "time": "20:30",
+          "venue": "Caddebostan Kültür Merkezi",
+          "city": "İstanbul",
+          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/caddebostan-kultur-merkezi",
+          "first_seen": "2026-12-23T11:03:29+00:00"
+        },
+        {
+          "date": "2027-01-26",
+          "weekday_tr": "Salı",
+          "time": "20:30",
+          "venue": "Oyun Atölyesi",
+          "city": "İstanbul",
+          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/oyun-atolyesi",
+          "first_seen": "2026-12-23T11:03:29+00:00"
         },
         {
           "date": "2027-02-08",
