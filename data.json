@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T11:04:24+00:00",
+  "updated_at": "2026-12-25T11:15:03+00:00",
   "plays": [
     {
       "url": "https://tiyatrolar.com.tr/tiyatro/monologlar-muzesi-pavyon",
@@ -7,15 +7,6 @@
       "image": "https://tiyatrolar.com.tr/files/activity/m/monologlar-muzesi-pavyon/image/monologlar-muzesi-pavyon.jpg?v=1789658726",
       "ticket_url": "https://tiyatrolar.com.tr/tiyatro-bilet/monologlar-muzesi-pavyon",
       "sessions": [
-        {
-          "date": "2026-12-24",
-          "weekday_tr": "Perşembe",
-          "time": "20:30",
-          "venue": "",
-          "city": "",
-          "venue_url": "",
-          "first_seen": "2026-10-29T10:35:01+00:00"
-        },
         {
           "date": "2026-12-26",
           "weekday_tr": "Cumartesi",
@@ -195,15 +186,6 @@
       "image": "https://tiyatrolar.com.tr/files/activity/d/donme-dolap-4/image/donme-dolap-4.jpg?v=1776682636",
       "ticket_url": "https://tiyatrolar.com.tr/tiyatro-bilet/donme-dolap-4",
       "sessions": [
-        {
-          "date": "2026-12-24",
-          "weekday_tr": "Perşembe",
-          "time": "20:00",
-          "venue": "Caddebostan Kültür Merkezi",
-          "city": "İstanbul",
-          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/caddebostan-kultur-merkezi",
-          "first_seen": "2026-11-20T12:21:12+00:00"
-        },
         {
           "date": "2027-01-17",
           "weekday_tr": "Pazar",
@@ -891,6 +873,15 @@
           "city": "İstanbul",
           "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/zorlu-center-psm",
           "first_seen": "2026-11-21T11:54:28+00:00"
+        },
+        {
+          "date": "2027-02-01",
+          "weekday_tr": "Pazartesi",
+          "time": "19:00",
+          "venue": "Alan Kadıköy",
+          "city": "İstanbul",
+          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/alan-kadikoy",
+          "first_seen": "2026-12-25T11:15:03+00:00"
         }
       ],
       "error": null
