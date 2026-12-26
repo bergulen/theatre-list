@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T11:15:03+00:00",
+  "updated_at": "2026-12-26T10:44:27+00:00",
   "plays": [
     {
       "url": "https://tiyatrolar.com.tr/tiyatro/monologlar-muzesi-pavyon",
@@ -623,15 +623,6 @@
       "image": "https://tiyatrolar.com.tr/files/activity/b/bence-katil-oldurdu/image/bence-katil-oldurdu.jpg?v=1783688657",
       "ticket_url": "https://tiyatrolar.com.tr/tiyatro/bence-katil-oldurdu",
       "sessions": [
-        {
-          "date": "2026-12-25",
-          "weekday_tr": "Cuma",
-          "time": "20:00",
-          "venue": "Atatürk Kültür Merkezi",
-          "city": "İstanbul",
-          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/ataturk-kultur-merkezi",
-          "first_seen": "2026-12-01T22:05:01+00:00"
-        },
         {
           "date": "2026-12-26",
           "weekday_tr": "Cumartesi",
