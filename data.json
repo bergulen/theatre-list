@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T12:41:18+00:00",
+  "updated_at": "2026-12-29T11:51:40+00:00",
   "plays": [
     {
       "url": "https://tiyatrolar.com.tr/tiyatro/monologlar-muzesi-pavyon",
@@ -612,53 +612,7 @@
       "title": "Aslında Kaşık Yok",
       "image": "https://tiyatrolar.com.tr/files/activity/a/aslinda-kasik-yok/image/aslinda-kasik-yok.jpg?v=1790869685",
       "ticket_url": "https://tiyatrolar.com.tr/tiyatro/aslinda-kasik-yok",
-      "sessions": [
-        {
-          "date": "2026-12-29",
-          "weekday_tr": "Salı",
-          "time": "20:00",
-          "venue": "Mecidiyeköy Büyük Sahne",
-          "city": "İstanbul",
-          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/mecidiyekoy-buyuk-sahne",
-          "first_seen": "2026-12-01T22:05:01+00:00"
-        },
-        {
-          "date": "2026-12-30",
-          "weekday_tr": "Çarşamba",
-          "time": "20:00",
-          "venue": "Mecidiyeköy Büyük Sahne",
-          "city": "İstanbul",
-          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/mecidiyekoy-buyuk-sahne",
-          "first_seen": "2026-12-01T22:05:01+00:00"
-        },
-        {
-          "date": "2027-01-02",
-          "weekday_tr": "Cumartesi",
-          "time": "20:00",
-          "venue": "Mecidiyeköy Büyük Sahne",
-          "city": "İstanbul",
-          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/mecidiyekoy-buyuk-sahne",
-          "first_seen": "2026-12-18T10:11:47+00:00"
-        },
-        {
-          "date": "2027-01-03",
-          "weekday_tr": "Pazar",
-          "time": "15:00",
-          "venue": "Mecidiyeköy Büyük Sahne",
-          "city": "İstanbul",
-          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/mecidiyekoy-buyuk-sahne",
-          "first_seen": "2026-12-18T10:11:47+00:00"
-        },
-        {
-          "date": "2027-01-03",
-          "weekday_tr": "Pazar",
-          "time": "20:00",
-          "venue": "Mecidiyeköy Büyük Sahne",
-          "city": "İstanbul",
-          "venue_url": "https://tiyatrolar.com.tr/sahne/istanbul/mecidiyekoy-buyuk-sahne",
-          "first_seen": "2026-12-18T10:11:47+00:00"
-        }
-      ],
+      "sessions": [],
       "error": null
     },
     {
